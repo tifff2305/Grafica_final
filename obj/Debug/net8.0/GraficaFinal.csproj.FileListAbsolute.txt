@@ -40,3 +40,4 @@ E:\Tifanny\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\obj\Deb
 E:\Tifanny\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\obj\Debug\net8.0\GraficaFinal.pdb
 E:\Tifanny\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\obj\Debug\net8.0\GraficaFinal.genruntimeconfig.cache
 E:\Tifanny\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\obj\Debug\net8.0\ref\GraficaFinal.dll
+E:\Tifanny\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\obj\Debug\net8.0\GraficaFinal.sourcelink.json

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GraficaFinal")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+40e3ecc893ffafae5b6f3fc39d5f63e20521572d")]
 [assembly: System.Reflection.AssemblyProductAttribute("GraficaFinal")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GraficaFinal")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

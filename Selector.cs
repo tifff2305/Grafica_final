@@ -1,5 +1,4 @@
 using System;
-using System.Collections.Generic;
 using OpenTK.Input;
 using GraficaFinal.Modelos;
 
@@ -8,112 +7,84 @@ namespace GraficaFinal.Utilidades
     public class SelectorPartes
     {
         private Parte? parteSeleccionada;
-        private Movimientos movimientosParte = new Movimientos();
+        private readonly Movimientos movimientosParte = new Movimientos();
         private string nombreParteSeleccionada = "Ninguna";
 
+        // Método principal: procesa el click y selecciona la parte
         public bool ProcesarClick(float mouseX, float mouseY, int windowWidth, int windowHeight, Escenario escenario)
         {
-
-            Console.WriteLine($"Click en: Mouse({mouseX}, {mouseY}) Ventana({windowWidth}x{windowHeight})");
-
-            // Convertir coordenadas de mouse a coordenadas del mundo
             var puntoClick = ConvertirMouseAMundo(mouseX, mouseY, windowWidth, windowHeight);
-            Console.WriteLine($"Punto 3D: ({puntoClick.X:F2}, {puntoClick.Y:F2}, {puntoClick.Z:F2})");
 
-            // Variables para encontrar la parte más cercana
             Parte parteEncontrada = null;
             string nombreParteEncontrada = "";
             float distanciaMinima = float.MaxValue;
 
-            // Buscar en todos los objetos del escenario
+            // Buscar la parte más cercana al click
             foreach (var (nombreObjeto, objeto) in escenario.Objetos)
             {
-                Console.WriteLine($"Revisando objeto: {nombreObjeto}");
-
                 foreach (var (nombreParte, parte) in objeto.Partes)
                 {
-                    var centroParte = parte.CalcularCentro();
+                    var centro = parte.CalcularCentro();
                     float radio = CalcularRadioParte(parte);
+                    float distancia = Distancia2D(puntoClick, centro);
 
-                    // Calcular distancia
-                    float dx = puntoClick.X - centroParte.X;
-                    float dy = puntoClick.Y - centroParte.Y;
-                    float distancia = (float)Math.Sqrt(dx * dx + dy * dy);
-
-                    Console.WriteLine($"  Parte: {nombreParte} - Centro({centroParte.X:F2}, {centroParte.Y:F2}, {centroParte.Z:F2}) Radio: {radio:F2}");
-                    Console.WriteLine($"    Distancia: {distancia:F2} vs Radio: {radio:F2}");
-
-                    // Si está dentro del radio Y es más cercana que la anterior
                     if (distancia <= radio && distancia < distanciaMinima)
                     {
                         parteEncontrada = parte;
                         nombreParteEncontrada = nombreParte;
                         distanciaMinima = distancia;
-                        Console.WriteLine($"    ¡Nueva candidata más cercana! {nombreParte} (distancia: {distancia:F2})");
                     }
                 }
             }
 
-            // Si se encontró alguna parte
             if (parteEncontrada != null)
             {
-                Console.WriteLine($"¡PARTE SELECCIONADA! {nombreParteEncontrada} (distancia final: {distanciaMinima:F2})");
                 SeleccionarParte(parteEncontrada, nombreParteEncontrada);
                 return true;
             }
 
-            Console.WriteLine("No se encontró ninguna parte");
             LimpiarSeleccion();
             return false;
         }
 
-        private Vertice ConvertirMouseAMundo(float mouseX, float mouseY, int windowWidth, int windowHeight)
-        {
-            float x = (mouseX / windowWidth - 0.5f) * 20;
-            float y = (0.5f - mouseY / windowHeight) * 15;
-            float z = 0;
+        // Convierte coordenadas de mouse a coordenadas en el mundo 3D
+        private Vertice ConvertirMouseAMundo(float mouseX, float mouseY, int w, int h) =>
+            new Vertice(
+                (mouseX / w - 0.5f) * 20,   // Escala X
+                (0.5f - mouseY / h) * 15,   // Escala Y
+                0                           // Plano Z fijo
+            );
 
-            return new Vertice(x, y, z);
+        // Calcula distancia 2D (solo X, Y)
+        private float Distancia2D(Vertice a, Vertice b)
+        {
+            float dx = a.X - b.X, dy = a.Y - b.Y;
+            return (float)Math.Sqrt(dx * dx + dy * dy);
         }
 
-        private bool EsClickEnParte(Vertice puntoClick, Parte parte)
-        {
-            var centroParte = parte.CalcularCentro();
-            float radioAproximado = CalcularRadioParte(parte);
-
-            float dx = puntoClick.X - centroParte.X;
-            float dy = puntoClick.Y - centroParte.Y;
-            float distancia = (float)Math.Sqrt(dx * dx + dy * dy);
-
-            Console.WriteLine($"    Distancia: {distancia:F2} vs Radio: {radioAproximado:F2}");
-
-            return distancia <= radioAproximado;
-        }
-
+        // Calcula radio aproximado de una parte (tamaño)
         private float CalcularRadioParte(Parte parte)
         {
-            if (parte.Caras.Count == 0) return 1.0f;
+            if (parte.Caras.Count == 0) return 1f;
 
-            var centroParte = parte.CalcularCentro();
-            float maxDistancia = 0f;
+            var centro = parte.CalcularCentro();
+            float max = 0;
 
             foreach (var cara in parte.Caras.Values)
-            {
-                foreach (var vertice in cara.Vertices.Values)
-                {
-                    float dx = vertice.X - centroParte.X;
-                    float dy = vertice.Y - centroParte.Y;
-                    float dz = vertice.Z - centroParte.Z;
-                    float distancia = (float)Math.Sqrt(dx * dx + dy * dy + dz * dz);
+                foreach (var v in cara.Vertices.Values)
+                    max = Math.Max(max, Distancia3D(v, centro));
 
-                    if (distancia > maxDistancia)
-                        maxDistancia = distancia;
-                }
-            }
-
-            return Math.Max(maxDistancia * 1.5f, 1.0f);
+            return Math.Max(max * 1.5f, 1f);
         }
 
+        // Distancia 3D (X, Y, Z)
+        private float Distancia3D(Vertice a, Vertice b)
+        {
+            float dx = a.X - b.X, dy = a.Y - b.Y, dz = a.Z - b.Z;
+            return (float)Math.Sqrt(dx * dx + dy * dy + dz * dz);
+        }
+
+        // Selecciona una parte encontrada
         private void SeleccionarParte(Parte parte, string nombre)
         {
             parteSeleccionada = parte;
@@ -121,17 +92,18 @@ namespace GraficaFinal.Utilidades
             movimientosParte.EstablecerObjeto(parte);
         }
 
+        // Procesa los movimientos de teclado sobre la parte seleccionada
         public void ProcesarMovimientos(KeyboardState teclado)
         {
             if (parteSeleccionada != null)
-            {
                 movimientosParte.ProcesarTeclado(teclado);
-            }
         }
 
+        // Propiedades de lectura
         public bool HayParteSeleccionada => parteSeleccionada != null;
         public string NombreParteSeleccionada => nombreParteSeleccionada;
 
+        // Limpia selección
         public void LimpiarSeleccion()
         {
             parteSeleccionada = null;

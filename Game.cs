@@ -5,7 +5,7 @@ using OpenTK.Graphics.OpenGL;
 using OpenTK.Input;
 using GraficaFinal.Modelos;
 using GraficaFinal.Utilidades;
-using GraficaFinal.Objetos;
+//using GraficaFinal.Objetos;
 namespace GraficaFinal
 {
     class Game : GameWindow
