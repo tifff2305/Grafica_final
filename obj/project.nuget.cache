@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "dgSpecHash": "WqTLc7702mo=",
+  "success": true,
+  "projectFilePath": "E:\\Tifanny\\Semestre 12\\Programación Grafica\\Proyecto-Final\\GraficaFinal\\GraficaFinal.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Usuario\\.nuget\\packages\\microsoft.win32.systemevents\\8.0.0\\microsoft.win32.systemevents.8.0.0.nupkg.sha512",
+    "C:\\Users\\Usuario\\.nuget\\packages\\newtonsoft.json\\13.0.3\\newtonsoft.json.13.0.3.nupkg.sha512",
+    "C:\\Users\\Usuario\\.nuget\\packages\\opentk\\3.3.3\\opentk.3.3.3.nupkg.sha512",
+    "C:\\Users\\Usuario\\.nuget\\packages\\system.drawing.common\\8.0.11\\system.drawing.common.8.0.11.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "El paquete \"OpenTK 3.3.3\" se restauró con \".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1\" en lugar de la plataforma de destino del proyecto \"net8.0\". Puede que el paquete no sea totalmente compatible con el proyecto.",
+      "projectPath": "E:\\Tifanny\\Semestre 12\\Programación Grafica\\Proyecto-Final\\GraficaFinal\\GraficaFinal.csproj",
+      "warningLevel": 1,
+      "filePath": "E:\\Tifanny\\Semestre 12\\Programación Grafica\\Proyecto-Final\\GraficaFinal\\GraficaFinal.csproj",
+      "libraryId": "OpenTK",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    }
+  ]
+}

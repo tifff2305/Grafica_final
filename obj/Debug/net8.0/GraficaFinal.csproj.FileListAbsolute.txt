@@ -1,0 +1,42 @@
+D:\unidad D pariona\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\bin\Debug\net8.0\GraficaFinal.exe
+D:\unidad D pariona\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\bin\Debug\net8.0\GraficaFinal.deps.json
+D:\unidad D pariona\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\bin\Debug\net8.0\GraficaFinal.runtimeconfig.json
+D:\unidad D pariona\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\bin\Debug\net8.0\GraficaFinal.dll
+D:\unidad D pariona\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\bin\Debug\net8.0\GraficaFinal.pdb
+D:\unidad D pariona\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\unidad D pariona\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\unidad D pariona\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\bin\Debug\net8.0\OpenTK.dll
+D:\unidad D pariona\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\unidad D pariona\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\unidad D pariona\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\obj\Debug\net8.0\GraficaFinal.csproj.AssemblyReference.cache
+D:\unidad D pariona\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\obj\Debug\net8.0\GraficaFinal.GeneratedMSBuildEditorConfig.editorconfig
+D:\unidad D pariona\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\obj\Debug\net8.0\GraficaFinal.AssemblyInfoInputs.cache
+D:\unidad D pariona\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\obj\Debug\net8.0\GraficaFinal.AssemblyInfo.cs
+D:\unidad D pariona\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\obj\Debug\net8.0\GraficaFinal.csproj.CoreCompileInputs.cache
+D:\unidad D pariona\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\obj\Debug\net8.0\GraficaF.D609938F.Up2Date
+D:\unidad D pariona\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\obj\Debug\net8.0\GraficaFinal.dll
+D:\unidad D pariona\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\obj\Debug\net8.0\refint\GraficaFinal.dll
+D:\unidad D pariona\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\obj\Debug\net8.0\GraficaFinal.pdb
+D:\unidad D pariona\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\obj\Debug\net8.0\GraficaFinal.genruntimeconfig.cache
+D:\unidad D pariona\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\obj\Debug\net8.0\ref\GraficaFinal.dll
+E:\Tifanny\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\bin\Debug\net8.0\GraficaFinal.exe
+E:\Tifanny\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\bin\Debug\net8.0\GraficaFinal.deps.json
+E:\Tifanny\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\bin\Debug\net8.0\GraficaFinal.runtimeconfig.json
+E:\Tifanny\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\bin\Debug\net8.0\GraficaFinal.dll
+E:\Tifanny\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\bin\Debug\net8.0\GraficaFinal.pdb
+E:\Tifanny\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+E:\Tifanny\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\bin\Debug\net8.0\Newtonsoft.Json.dll
+E:\Tifanny\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\bin\Debug\net8.0\OpenTK.dll
+E:\Tifanny\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\bin\Debug\net8.0\System.Drawing.Common.dll
+E:\Tifanny\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Win32.SystemEvents.dll
+E:\Tifanny\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\obj\Debug\net8.0\GraficaFinal.csproj.AssemblyReference.cache
+E:\Tifanny\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\obj\Debug\net8.0\GraficaFinal.GeneratedMSBuildEditorConfig.editorconfig
+E:\Tifanny\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\obj\Debug\net8.0\GraficaFinal.AssemblyInfoInputs.cache
+E:\Tifanny\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\obj\Debug\net8.0\GraficaFinal.AssemblyInfo.cs
+E:\Tifanny\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\obj\Debug\net8.0\GraficaFinal.csproj.CoreCompileInputs.cache
+E:\Tifanny\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\obj\Debug\net8.0\GraficaF.D609938F.Up2Date
+E:\Tifanny\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\obj\Debug\net8.0\GraficaFinal.dll
+E:\Tifanny\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\obj\Debug\net8.0\refint\GraficaFinal.dll
+E:\Tifanny\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\obj\Debug\net8.0\GraficaFinal.pdb
+E:\Tifanny\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\obj\Debug\net8.0\GraficaFinal.genruntimeconfig.cache
+E:\Tifanny\Semestre 12\Programación Grafica\Proyecto-Final\GraficaFinal\obj\Debug\net8.0\ref\GraficaFinal.dll
